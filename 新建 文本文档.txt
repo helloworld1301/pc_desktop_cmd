@@ -1,0 +1,23 @@
+104.21.13.148
+104.18.121.182
+
+PS C:\Users\zzp> Get-ChildItem Env: | Where-Object { $_.Name -like "proxy"}} }
+PS C:\Users\zzp> Get-ChildItem Env: | Where-Object { $_.Name -like "*proxy"}
+
+Name                           Value
+----                           -----
+http_proxy                     http://127.0.0.1:10809
+https_proxy                    http://127.0.0.1:10809
+
+git config --global url." https://gh-proxy.com/https://github.com".insteadOf https://github.com
+ git config --global --unset url.https://github.com/.insteadof
+
+--------------
+github trend week:
+https://raw.githubusercontent.com/findmio/github-trending-api/main/raw/week.json
+cv：
+https://github.com/roboflow/supervision
+linux:
+https://github.com/tldr-pages/tldr
+ai推理优化:
+https://github.com/tracel-ai/burn
